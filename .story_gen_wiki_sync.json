@@ -22,6 +22,7 @@
     "ADR/0019-contract-registry-and-pipeline-governance.md",
     "ADR/0020-pages-hosted-mkdocs-snapshot.md",
     "ADR/0021-pages-hosted-python-api-reference.md",
+    "ADR/0022-dashboard-png-export-surface.md",
     "ADR/README.md",
     "API.md",
     "Architecture-Diagrams.md",
