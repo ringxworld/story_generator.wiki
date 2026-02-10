@@ -30,6 +30,8 @@
     "ADR/0028-qa-evaluation-harness-and-calibration-gates.md",
     "ADR/0029-nlp-provider-resilience-and-insight-calibration.md",
     "ADR/0030-openapi-snapshot-and-hosted-api-reference.md",
+    "ADR/0031-keycloak-oidc-auth.md",
+    "ADR/0032-batch-pipeline-re-zero-benchmark.md",
     "ADR/README.md",
     "API.md",
     "Architecture-Diagrams.md",
