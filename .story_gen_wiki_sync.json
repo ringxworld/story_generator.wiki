@@ -25,7 +25,6 @@
     "ADR/0022-dashboard-png-export-surface.md",
     "ADR/0023-dashboard-read-model-v1-endpoints.md",
     "ADR/0024-dashboard-timeline-and-heatmap-export-surfaces.md",
-    "ADR/0025-dashboard-interaction-and-export-presets.md",
     "ADR/0026-storage-adapter-boundary-and-decision-spike.md",
     "ADR/0027-pipeline-ingestion-resilience-and-canary.md",
     "ADR/0028-qa-evaluation-harness-and-calibration-gates.md",
